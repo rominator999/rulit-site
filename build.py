@@ -89,47 +89,94 @@ T = {
 }
 
 
+import site_fr, site_es, site_ar  # noqa: E402
+from privacy import P  # noqa: E402
+from terms import TERMS  # noqa: E402
+
+# Languages of the website (not of the app). Order = order in the language switch.
+LANGS = [("en", "EN"), ("ru", "RU"), ("fr", "FR"), ("es", "ES"), ("ar", "AR")]
+RTL = {"ar"}
+HOME = {"en": T["en"], "ru": T["ru"], "fr": site_fr.HOME, "es": site_es.HOME, "ar": site_ar.HOME}
+DOCS = {
+    "privacy": {"en": P["en"], "ru": P["ru"], "fr": site_fr.PRIVACY, "es": site_es.PRIVACY, "ar": site_ar.PRIVACY},
+    "terms": {"en": TERMS["en"], "ru": TERMS["ru"], "fr": site_fr.TERMS, "es": site_es.TERMS, "ar": site_ar.TERMS},
+}
+
+
+def prefix(lang: str) -> str:
+    return "" if lang == "en" else lang + "/"
+
+
 def icon(name: str) -> str:
     return f'<svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[name]}</svg>'
 
 
-def page(t: dict) -> str:
-    d = t["dir"]
-    en_href = d or "./"
-    ru_href = "./" if t["lang"] == "ru" else "ru/"
+def head_html(lang: str, title: str, slug: str, d: str, desc: str = "") -> str:
+    tail = f"{slug}/" if slug else ""
+    alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="https://rulit.app/{prefix(l)}{tail}">' for l, _ in LANGS)
+    url = f"https://rulit.app/{prefix(lang)}{tail}"
+    meta = ""
+    if desc:
+        meta = (f'  <meta name="description" content="{desc}">\n  <meta property="og:title" content="{title}">\n'
+                f'  <meta property="og:description" content="{desc}">\n  <meta property="og:url" content="{url}">\n'
+                f'  <meta property="og:type" content="website">\n')
+    rtl = ' dir="rtl"' if lang in RTL else ""
+    return f"""<!DOCTYPE html>
+<html lang="{lang}"{rtl}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+{meta}  <meta name="theme-color" content="#0F3D2E">
+  <link rel="icon" href="{d}favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="{url}">
+  <link rel="alternate" hreflang="x-default" href="https://rulit.app/{tail}">
+{alts}
+  <link rel="stylesheet" href="{d}assets/style.css">
+</head>"""
+
+
+def top(lang: str, slug: str, d: str) -> str:
+    tail = f"{slug}/" if slug else ""
+    links = "\n".join(
+        f'        <a href="/{prefix(l)}{tail}" hreflang="{l}" lang="{l}" data-lang="{l}"'
+        f'{" aria-current=" + chr(34) + "page" + chr(34) if l == lang else ""}>{label}</a>'
+        for l, label in LANGS)
+    return f"""<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/{prefix(lang)}" dir="ltr"><img src="{d}assets/icon.svg" alt="">Rulit</a>
+      <nav class="lang" aria-label="Language">
+{links}
+      </nav>
+    </div>
+  </header>
+"""
+
+
+def bottom(t: dict, lang: str, d: str) -> str:
+    p = "/" + prefix(lang)
+    return f"""  <footer>
+    <div class="wrap">
+      <span>{t['footer']}</span>
+      <span class="links"><a href="{p}privacy/">{t['priv_link']}</a> · <a href="{p}terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app" dir="ltr">support@rulit.app</a></span>
+    </div>
+  </footer>
+  <script src="{d}assets/lang.js" defer></script>
+</body>
+</html>
+"""
+
+
+def page(lang: str) -> str:
+    t = HOME[lang]
+    d = "" if lang == "en" else "../"
     cards = "\n".join(
         f'        <article class="card"><div class="ico">{icon(i)}</div><h3>{h}</h3><p>{p}</p></article>'
         for i, h, p in t["features"]
     )
     facts = "\n".join(f'        <div class="fact"><b>{b}</b><span>{s}</span></div>' for b, s in t["facts"])
-    return f"""<!DOCTYPE html>
-<html lang="{t['lang']}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{t['title']}</title>
-  <meta name="description" content="{t['desc']}">
-  <meta name="theme-color" content="#0F3D2E">
-  <link rel="icon" href="{d}favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="https://rulit.app/">
-  <link rel="alternate" hreflang="ru" href="https://rulit.app/ru/">
-  <meta property="og:title" content="{t['title']}">
-  <meta property="og:description" content="{t['desc']}">
-  <meta property="og:url" content="https://rulit.app/{'ru/' if t['lang'] == 'ru' else ''}">
-  <meta property="og:type" content="website">
-  <link rel="stylesheet" href="{d}assets/style.css">
-</head>
-<body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="./"><img src="{d}assets/icon.svg" alt="">Rulit</a>
-      <nav class="lang" aria-label="Language">
-        <a href="{en_href}" hreflang="en" lang="en" {t['lang_en']} data-lang="en">EN</a>
-        <a href="{ru_href}" hreflang="ru" lang="ru" {t['lang_ru']} data-lang="ru">RU</a>
-      </nav>
-    </div>
-  </header>
-
+    return head_html(lang, t["title"], "", d, t["desc"]) + "\n" + top(lang, "", d) + f"""
   <main>
     <section class="hero">
       <div class="wrap">
@@ -179,38 +226,55 @@ def page(t: dict) -> str:
       <div class="wrap">
         <div class="contact">
           <div><h2>{t['c_h']}</h2><p>{t['c_p']}</p></div>
-          <a class="btn" href="{t['mailto']}">{t['c_btn']}</a>
+          <a class="btn" href="{t['mailto']}" dir="ltr">{t['c_btn']}</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <span>{t['footer']}</span>
-      <span class="links"><a href="{t['priv_href']}">{t['priv_link']}</a> · <a href="terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
-    </div>
-  </footer>
-  <script src="{d}assets/lang.js" defer></script>
-</body>
-</html>
-"""
+""" + bottom(t, lang, d)
 
 
-from privacy import privacy_page, P  # noqa: E402
-from terms import TERMS  # noqa: E402
+def block(x) -> str:
+    if isinstance(x, list):
+        return "<ul>" + "".join(f"<li>{i}</li>" for i in x) + "</ul>"
+    return f"<p>{x}</p>"
+
+
+def doc_page(slug: str, lang: str) -> str:
+    p = DOCS[slug][lang]
+    t = HOME[lang]
+    d = "../" if lang == "en" else "../../"
+    summary = "".join(f"<li>{s}</li>" for s in p["summary"])
+    body = "\n".join(f"        <h2>{h}</h2>\n        " + "".join(block(x) for x in blocks) for h, blocks in p["sections"])
+    note = f"<p class=\"tr-note\">{p['note']}</p>" if p.get("note") else ""
+    return head_html(lang, p["title"], slug, d) + "\n" + top(lang, slug, d) + f"""
+  <main>
+    <section class="doc-head">
+      <div class="wrap">
+        <h1>{p['h1']}</h1>
+        <p>{p['updated']}</p>{note}
+      </div>
+    </section>
+    <section class="doc">
+      <div class="wrap">
+        <div class="summary"><b>{p['summary_h']}</b><ul>{summary}</ul></div>
+{body}
+        <p style="margin-top:40px"><a href="/{prefix(lang)}">{p['back']}</a></p>
+      </div>
+    </section>
+  </main>
+
+""" + bottom(t, lang, d)
 
 
 if __name__ == "__main__":
     root = Path(__file__).parent
-    (root / "index.html").write_text(page(T["en"]), encoding="utf-8")
-    (root / "ru").mkdir(exist_ok=True)
-    (root / "ru" / "index.html").write_text(page(T["ru"]), encoding="utf-8")
-    (root / "privacy").mkdir(exist_ok=True)
-    (root / "privacy" / "index.html").write_text(privacy_page(P["en"], T["en"]), encoding="utf-8")
-    (root / "ru" / "privacy").mkdir(exist_ok=True)
-    (root / "ru" / "privacy" / "index.html").write_text(privacy_page(P["ru"], T["ru"]), encoding="utf-8")
-    for lang, base in (("en", root), ("ru", root / "ru")):
-        (base / "terms").mkdir(exist_ok=True)
-        (base / "terms" / "index.html").write_text(privacy_page(TERMS[lang], T[lang], "terms"), encoding="utf-8")
-    print("built home, privacy and terms pages (en + ru)")
+    for lang, _ in LANGS:
+        base = root / prefix(lang)
+        base.mkdir(exist_ok=True)
+        (base / "index.html").write_text(page(lang), encoding="utf-8")
+        for slug in DOCS:
+            (base / slug).mkdir(exist_ok=True)
+            (base / slug / "index.html").write_text(doc_page(slug, lang), encoding="utf-8")
+    print("built", ", ".join(l for l, _ in LANGS), "× home, privacy, terms")

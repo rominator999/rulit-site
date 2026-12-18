@@ -1,5 +1,5 @@
-"""Terms of use (English and Russian). Rendered with the same template as the privacy policy (privacy.privacy_page).
-When the rules change (e.g. Premium appears), update both languages and the date."""
+"""Terms of use (English and Russian). Rendered by build.py (doc_page). Other languages in site_<lang>.py.
+When the rules change (e.g. Premium appears), update every language (en, ru, site_fr/es/ar.py) and the date."""
 
 TERMS = {
     "en": {
@@ -76,6 +76,7 @@ TERMS = {
         "title": "Rulit — Условия использования",
         "h1": "Условия использования",
         "updated": "Действуют с 18 декабря 2026 года",
+        "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
             "Rulit можно бесплатно использовать для своих машин и машин семьи.",

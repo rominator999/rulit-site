@@ -1,5 +1,5 @@
-"""Privacy policy texts (English and Russian) and the page template. Built by build.py.
-When the app starts collecting anything new, update both languages and the date."""
+"""Privacy policy texts (English and Russian; other languages in site_<lang>.py). Built by build.py.
+When the app starts collecting anything new, update every language (en, ru, site_fr/es/ar.py) and the date."""
 
 P = {
     "en": {
@@ -74,6 +74,7 @@ P = {
         "title": "Rulit — Политика конфиденциальности",
         "h1": "Политика конфиденциальности",
         "updated": "Действует с 18 декабря 2026 года",
+        "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
             "Ваши машины, заправки, ремонты и фото хранятся на вашем телефоне.",
@@ -139,72 +140,3 @@ P = {
         "back": "← На главную Rulit",
     },
 }
-
-
-def _block(x):
-    if isinstance(x, list):
-        return "<ul>" + "".join(f"<li>{i}</li>" for i in x) + "</ul>"
-    return f"<p>{x}</p>"
-
-
-def privacy_page(p: dict, t: dict, slug: str = "privacy") -> str:
-    ru = t["lang"] == "ru"
-    d = "../../" if ru else "../"
-    en_href = f"../../{slug}/" if ru else "./"
-    ru_href = "./" if ru else f"../ru/{slug}/"
-    url = "https://rulit.app/" + ("ru/" if ru else "") + f"{slug}/"
-    summary = "".join(f"<li>{s}</li>" for s in p["summary"])
-    body = "\n".join(
-        f"        <h2>{h}</h2>\n        " + "".join(_block(x) for x in blocks)
-        for h, blocks in p["sections"]
-    )
-    return f"""<!DOCTYPE html>
-<html lang="{t['lang']}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{p['title']}</title>
-  <meta name="theme-color" content="#0F3D2E">
-  <link rel="icon" href="{d}favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="https://rulit.app/{slug}/">
-  <link rel="alternate" hreflang="ru" href="https://rulit.app/ru/{slug}/">
-  <link rel="canonical" href="{url}">
-  <link rel="stylesheet" href="{d}assets/style.css">
-</head>
-<body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="../"><img src="{d}assets/icon.svg" alt="">Rulit</a>
-      <nav class="lang" aria-label="Language">
-        <a href="{en_href}" hreflang="en" lang="en" {t['lang_en']} data-lang="en">EN</a>
-        <a href="{ru_href}" hreflang="ru" lang="ru" {t['lang_ru']} data-lang="ru">RU</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="doc-head">
-      <div class="wrap">
-        <h1>{p['h1']}</h1>
-        <p>{p['updated']}</p>
-      </div>
-    </section>
-    <section class="doc">
-      <div class="wrap">
-        <div class="summary"><b>{p['summary_h']}</b><ul>{summary}</ul></div>
-{body}
-        <p style="margin-top:40px"><a href="../">{p['back']}</a></p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>{t['footer']}</span>
-      <span class="links"><a href="../privacy/">{t['priv_link']}</a> · <a href="../terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
-    </div>
-  </footer>
-  <script src="{d}assets/lang.js" defer></script>
-</body>
-</html>
-"""

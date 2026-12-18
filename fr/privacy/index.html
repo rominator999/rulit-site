@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rulit — Politique de confidentialité</title>
+  <meta name="theme-color" content="#0F3D2E">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://rulit.app/fr/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://rulit.app/privacy/">
+  <link rel="alternate" hreflang="en" href="https://rulit.app/privacy/">
+  <link rel="alternate" hreflang="ru" href="https://rulit.app/ru/privacy/">
+  <link rel="alternate" hreflang="fr" href="https://rulit.app/fr/privacy/">
+  <link rel="alternate" hreflang="es" href="https://rulit.app/es/privacy/">
+  <link rel="alternate" hreflang="ar" href="https://rulit.app/ar/privacy/">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/fr/" dir="ltr"><img src="../../assets/icon.svg" alt="">Rulit</a>
+      <nav class="lang" aria-label="Language">
+        <a href="/privacy/" hreflang="en" lang="en" data-lang="en">EN</a>
+        <a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">RU</a>
+        <a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr" aria-current="page">FR</a>
+        <a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">ES</a>
+        <a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">AR</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-head">
+      <div class="wrap">
+        <h1>Politique de confidentialité</h1>
+        <p>En vigueur depuis le 18 décembre 2026</p><p class="tr-note">Ceci est une traduction. En cas de divergence, la version anglaise fait foi.</p>
+      </div>
+    </section>
+    <section class="doc">
+      <div class="wrap">
+        <div class="summary"><b>En bref</b><ul><li>Vos voitures, pleins, réparations et photos sont stockés sur votre téléphone.</li><li>Pas de compte, pas de nom, pas d'e-mail. Ni publicité, ni statistiques, ni pistage. Nous ne vendons jamais de données.</li><li>Les données ne quittent le téléphone que pour les fonctions que vous utilisez : synchronisation, lecture des photos par l'IA, vérification des mises à jour.</li></ul></div>
+        <h2>Qui sommes-nous</h2>
+        <p>Rulit est une application Android de suivi de l'entretien et du carburant. Cette politique couvre l'application Rulit et le site rulit.app. Contact : <a href="mailto:support@rulit.app">support@rulit.app</a>.</p>
+        <h2>Données stockées sur votre téléphone</h2>
+        <p>Tout ce que vous saisissez — voitures, kilométrage, pleins, prix, entretiens et réparations, rappels, photos de factures, réglages — est conservé dans le stockage de l'application sur votre téléphone.</p><p>Les sauvegardes sont enregistrées sous forme de fichiers sur votre téléphone (dossier Download/Rulit). C'est vous qui décidez où elles vont ensuite.</p><p>Désinstaller l'application supprime ses données du téléphone ; les fichiers de sauvegarde restent jusqu'à ce que vous les supprimiez.</p>
+        <h2>Appareil photo et micro</h2>
+        <p>L'appareil photo ne sert que lorsque vous scannez le compteur, l'afficheur d'une pompe, une facture ou un code QR. Les chiffres et les codes QR sont reconnus sur le téléphone.</p><p>La saisie vocale utilise la reconnaissance vocale intégrée d'Android (fournie par Google ou le fabricant du téléphone). Rulit ne reçoit que le texte reconnu, jamais l'audio.</p>
+        <h2>Lecture des photos et des phrases par l'IA</h2>
+        <p>Quand la reconnaissance sur le téléphone ne suffit pas, ou quand vous choisissez une photo de la galerie ou scannez une facture, Rulit envoie cette seule photo (ou la phrase reconnue) au modèle Gemini de Google via Firebase AI Logic et reçoit les chiffres trouvés.</p><p>Rulit ne conserve pas ces photos sur un serveur. Google les traite selon ses propres conditions. Rulit utilise actuellement l'offre gratuite de Google, dans laquelle Google peut utiliser le contenu envoyé pour améliorer ses services — n'envoyez donc pas de photos montrant ce que vous voulez garder privé.</p><p>Chaque téléphone dispose d'une limite quotidienne de lectures par l'IA.</p>
+        <h2>Identifiant anonyme</h2>
+        <p>La première fois que l'application a besoin des services de Google, elle obtient un identifiant anonyme aléatoire auprès de Firebase Authentication. Il n'est lié ni à votre nom, ni à votre e-mail, ni à votre numéro de téléphone, ni à votre compte Google.</p><p>Firebase App Check vérifie que les requêtes proviennent bien de l'application Rulit authentique.</p>
+        <h2>Synchronisation familiale (facultative)</h2>
+        <p>Si vous créez un garage familial ou en rejoignez un avec un code QR, les données du garage — voitures, enregistrements, rappels et photos de factures compressées — sont stockées dans Google Cloud Firestore afin que chaque téléphone du garage voie les mêmes données.</p><p>Seuls les téléphones membres de ce garage peuvent les lire. Le téléphone maître du garage peut retirer des membres ; un conducteur peut quitter le garage à tout moment. Les données du téléphone restent lorsque la synchronisation s'arrête.</p>
+        <h2>Informations techniques pendant la bêta</h2>
+        <p>Pendant la bêta de Rulit, chaque téléphone envoie un court relevé technique : modèle du téléphone, version d'Android, version de l'application, nombre de voitures, état de la synchronisation et dernière erreur. Il sert uniquement à aider les testeurs et à corriger les problèmes. Il ne contient aucune donnée sur les voitures.</p>
+        <h2>Mises à jour et signalements</h2>
+        <p>Pour vérifier s'il existe une nouvelle version, l'application contacte GitHub (github.com), qui voit votre adresse IP comme n'importe quel site.</p><p>Les signalements de problème s'ouvrent dans votre application de messagerie. Vous voyez le texte et décidez de l'envoyer ou non à support@rulit.app. Nous n'utilisons votre e-mail que pour vous répondre.</p>
+        <h2>Ce que nous ne faisons pas</h2>
+        <ul><li>Pas de publicité ni d'identifiant publicitaire.</li><li>Pas de SDK de statistiques ou de pistage, pas d'accès à la localisation ni aux contacts.</li><li>Nous ne vendons ni ne louons de données et ne les partageons avec personne d'autre que les services cités plus haut (Google Firebase et Gemini, GitHub, Cloudflare).</li></ul>
+        <h2>Le site rulit.app</h2>
+        <p>Le site n'utilise ni cookies, ni statistiques, ni polices externes. Il est servi par Cloudflare, qui traite votre adresse IP pour afficher les pages et protéger le site. Si vous choisissez une langue, votre navigateur s'en souvient localement.</p>
+        <h2>Conservation et suppression</h2>
+        <p>Les données du téléphone restent jusqu'à ce que vous les supprimiez ou désinstalliez l'application.</p><p>Les données synchronisées d'un garage restent sur le serveur jusqu'à ce que vous nous demandiez de les supprimer. Les relevés techniques de la bêta sont supprimés à la fin de la bêta.</p><p>Pour supprimer tout ce que nous détenons sur votre téléphone, écrivez à <a href="mailto:support@rulit.app?subject=Delete%20my%20data">support@rulit.app</a> en indiquant l'identifiant du téléphone affiché dans les réglages de l'application ; pour un garage familial, la demande doit venir du propriétaire du téléphone maître. Nous les supprimerons sous 30 jours.</p>
+        <h2>Sécurité</h2>
+        <p>Toutes les connexions sont chiffrées (HTTPS). L'accès aux données synchronisées est contrôlé sur le serveur par des règles de sécurité : seuls les téléphones d'un garage peuvent les lire.</p>
+        <h2>Enfants</h2>
+        <p>Rulit s'adresse aux conducteurs et ne vise pas les enfants de moins de 13 ans. Nous ne collectons pas sciemment de données d'enfants.</p>
+        <h2>Modifications</h2>
+        <p>Si cette politique change, nous mettrons à jour cette page et la date ci-dessus. Les changements importants seront aussi annoncés dans l'application.</p>
+        <p style="margin-top:40px"><a href="/fr/">← Retour à Rulit</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Rulit</span>
+      <span class="links"><a href="/fr/privacy/">Confidentialité</a> · <a href="/fr/terms/">Conditions d'utilisation</a> · <a href="mailto:support@rulit.app" dir="ltr">support@rulit.app</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/lang.js" defer></script>
+</body>
+</html>

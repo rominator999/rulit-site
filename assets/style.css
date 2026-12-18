@@ -106,8 +106,16 @@ footer a { color: var(--muted); }
 .doc h2 { font-size: clamp(21px, 2.6vw, 25px); margin: 40px 0 10px; }
 .doc h2:first-child { margin-top: 0; }
 .doc p, .doc li { font-size: 16.5px; }
-.doc ul { padding-left: 1.2em; }
+.doc ul { padding-inline-start: 1.2em; }
 .doc li { margin: 6px 0; }
-.doc .summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--lime); border-radius: var(--radius); padding: 20px 24px; }
+.doc .summary { background: var(--card); border: 1px solid var(--line); border-inline-start: 4px solid var(--lime); border-radius: var(--radius); padding: 20px 24px; }
 .doc .summary ul { margin: 8px 0 0; }
 footer .links a { margin: 0; }
+.doc-head .tr-note { margin-top: 6px; font-style: italic; }
+
+/* Right-to-left (Arabic) */
+[dir="rtl"] { font-family: system-ui, "Segoe UI", Tahoma, "Noto Sans Arabic", "Geeza Pro", Arial, sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2 { letter-spacing: 0; }
+[dir="rtl"] .badge { letter-spacing: 0; }
+@media (max-width: 420px) { .lang a { padding: 6px 8px; font-size: 13px; } }
+[dir="rtl"] .say q { quotes: "«" "»"; }
