@@ -49,6 +49,7 @@ T = {
         "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20beta",
         "lang_en": 'aria-current="page"', "lang_ru": "",
+        "priv_link": "Privacy policy", "priv_href": "privacy/",
     },
     "ru": {
         "lang": "ru", "dir": "../", "other": "../", "home": "./",
@@ -83,6 +84,7 @@ T = {
         "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20%D0%B1%D0%B5%D1%82%D0%B0",
         "lang_en": "", "lang_ru": 'aria-current="page"',
+        "priv_link": "Политика конфиденциальности", "priv_href": "privacy/",
     },
 }
 
@@ -186,7 +188,7 @@ def page(t: dict) -> str:
   <footer>
     <div class="wrap">
       <span>{t['footer']}</span>
-      <a href="mailto:support@rulit.app">support@rulit.app</a>
+      <span class="links"><a href="{t['priv_href']}">{t['priv_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
     </div>
   </footer>
   <script src="{d}assets/lang.js" defer></script>
@@ -195,9 +197,16 @@ def page(t: dict) -> str:
 """
 
 
+from privacy import privacy_page, P  # noqa: E402
+
+
 if __name__ == "__main__":
     root = Path(__file__).parent
     (root / "index.html").write_text(page(T["en"]), encoding="utf-8")
     (root / "ru").mkdir(exist_ok=True)
     (root / "ru" / "index.html").write_text(page(T["ru"]), encoding="utf-8")
-    print("built index.html and ru/index.html")
+    (root / "privacy").mkdir(exist_ok=True)
+    (root / "privacy" / "index.html").write_text(privacy_page(P["en"], T["en"]), encoding="utf-8")
+    (root / "ru" / "privacy").mkdir(exist_ok=True)
+    (root / "ru" / "privacy" / "index.html").write_text(privacy_page(P["ru"], T["ru"]), encoding="utf-8")
+    print("built index.html, ru/index.html, privacy/index.html, ru/privacy/index.html")

@@ -96,3 +96,18 @@ footer a { color: var(--muted); }
   .say { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+/* Text pages (privacy policy) */
+.doc-head { background: var(--ink); color: #fff; }
+.doc-head .wrap { padding: 56px 0 48px; }
+.doc-head h1 { font-size: clamp(32px, 5vw, 48px); margin: 0 0 10px; }
+.doc-head p { margin: 0; color: #A9C2B4; font-size: 15px; }
+.doc .wrap { max-width: 760px; }
+.doc h2 { font-size: clamp(21px, 2.6vw, 25px); margin: 40px 0 10px; }
+.doc h2:first-child { margin-top: 0; }
+.doc p, .doc li { font-size: 16.5px; }
+.doc ul { padding-left: 1.2em; }
+.doc li { margin: 6px 0; }
+.doc .summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--lime); border-radius: var(--radius); padding: 20px 24px; }
+.doc .summary ul { margin: 8px 0 0; }
+footer .links a { margin: 0; }
