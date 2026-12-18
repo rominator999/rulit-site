@@ -147,12 +147,12 @@ def _block(x):
     return f"<p>{x}</p>"
 
 
-def privacy_page(p: dict, t: dict) -> str:
+def privacy_page(p: dict, t: dict, slug: str = "privacy") -> str:
     ru = t["lang"] == "ru"
     d = "../../" if ru else "../"
-    en_href = "../../privacy/" if ru else "./"
-    ru_href = "./" if ru else "../ru/privacy/"
-    url = "https://rulit.app/" + ("ru/" if ru else "") + "privacy/"
+    en_href = f"../../{slug}/" if ru else "./"
+    ru_href = "./" if ru else f"../ru/{slug}/"
+    url = "https://rulit.app/" + ("ru/" if ru else "") + f"{slug}/"
     summary = "".join(f"<li>{s}</li>" for s in p["summary"])
     body = "\n".join(
         f"        <h2>{h}</h2>\n        " + "".join(_block(x) for x in blocks)
@@ -166,8 +166,8 @@ def privacy_page(p: dict, t: dict) -> str:
   <title>{p['title']}</title>
   <meta name="theme-color" content="#0F3D2E">
   <link rel="icon" href="{d}favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="https://rulit.app/privacy/">
-  <link rel="alternate" hreflang="ru" href="https://rulit.app/ru/privacy/">
+  <link rel="alternate" hreflang="en" href="https://rulit.app/{slug}/">
+  <link rel="alternate" hreflang="ru" href="https://rulit.app/ru/{slug}/">
   <link rel="canonical" href="{url}">
   <link rel="stylesheet" href="{d}assets/style.css">
 </head>
@@ -201,7 +201,7 @@ def privacy_page(p: dict, t: dict) -> str:
   <footer>
     <div class="wrap">
       <span>{t['footer']}</span>
-      <a href="mailto:support@rulit.app">support@rulit.app</a>
+      <span class="links"><a href="../privacy/">{t['priv_link']}</a> · <a href="../terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
     </div>
   </footer>
   <script src="{d}assets/lang.js" defer></script>

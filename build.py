@@ -49,7 +49,7 @@ T = {
         "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20beta",
         "lang_en": 'aria-current="page"', "lang_ru": "",
-        "priv_link": "Privacy policy", "priv_href": "privacy/",
+        "priv_link": "Privacy policy", "priv_href": "privacy/", "terms_link": "Terms of use",
     },
     "ru": {
         "lang": "ru", "dir": "../", "other": "../", "home": "./",
@@ -84,7 +84,7 @@ T = {
         "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20%D0%B1%D0%B5%D1%82%D0%B0",
         "lang_en": "", "lang_ru": 'aria-current="page"',
-        "priv_link": "Политика конфиденциальности", "priv_href": "privacy/",
+        "priv_link": "Политика конфиденциальности", "priv_href": "privacy/", "terms_link": "Условия использования",
     },
 }
 
@@ -188,7 +188,7 @@ def page(t: dict) -> str:
   <footer>
     <div class="wrap">
       <span>{t['footer']}</span>
-      <span class="links"><a href="{t['priv_href']}">{t['priv_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
+      <span class="links"><a href="{t['priv_href']}">{t['priv_link']}</a> · <a href="terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app">support@rulit.app</a></span>
     </div>
   </footer>
   <script src="{d}assets/lang.js" defer></script>
@@ -198,6 +198,7 @@ def page(t: dict) -> str:
 
 
 from privacy import privacy_page, P  # noqa: E402
+from terms import TERMS  # noqa: E402
 
 
 if __name__ == "__main__":
@@ -209,4 +210,7 @@ if __name__ == "__main__":
     (root / "privacy" / "index.html").write_text(privacy_page(P["en"], T["en"]), encoding="utf-8")
     (root / "ru" / "privacy").mkdir(exist_ok=True)
     (root / "ru" / "privacy" / "index.html").write_text(privacy_page(P["ru"], T["ru"]), encoding="utf-8")
-    print("built index.html, ru/index.html, privacy/index.html, ru/privacy/index.html")
+    for lang, base in (("en", root), ("ru", root / "ru")):
+        (base / "terms").mkdir(exist_ok=True)
+        (base / "terms" / "index.html").write_text(privacy_page(TERMS[lang], T[lang], "terms"), encoding="utf-8")
+    print("built home, privacy and terms pages (en + ru)")
