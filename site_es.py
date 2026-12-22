@@ -26,7 +26,7 @@ HOME = {
     "say_p": "Eso es un repostaje completo: el coche, el cuentakilómetros y el importe. El precio por litro se toma del repostaje anterior. Por ahora, la entrada por voz entiende inglés y ruso.",
     "p_h": "Reglas sencillas",
     "facts": [("Gratis", "Rulit es gratis durante la beta."), ("Sin anuncios", "Nunca en medio de tus datos."),
-              ("Sin registro", "Abre la app y empieza: sin correo ni contraseña."), ("Inglés y ruso", "La app está en inglés y ruso; pronto habrá más idiomas.")],
+              ("Sin registro", "Abre la app y empieza: sin correo ni contraseña."), ("5 idiomas", "Español, inglés, ruso, francés y árabe.")],
     "c_h": "¿Quieres probar Rulit?",
     "c_p": "Escríbenos y te añadiremos a la beta. Preguntas e ideas también son bienvenidas.",
     "c_btn": "support@rulit.app",

@@ -26,7 +26,7 @@ HOME = {
     "say_p": "Voilà un plein entier : la voiture, le compteur et le montant. Le prix au litre est repris du plein précédent. La saisie vocale comprend pour l'instant l'anglais et le russe.",
     "p_h": "Des règles simples",
     "facts": [("Gratuit", "Rulit est gratuit pendant la bêta."), ("Sans publicité", "Jamais au milieu de vos données."),
-              ("Sans inscription", "Ouvrez l'appli et c'est parti — ni e-mail, ni mot de passe."), ("Anglais et russe", "L'appli est en anglais et en russe ; d'autres langues arrivent.")],
+              ("Sans inscription", "Ouvrez l'appli et c'est parti — ni e-mail, ni mot de passe."), ("5 langues", "Français, anglais, russe, espagnol et arabe.")],
     "c_h": "Envie d'essayer Rulit ?",
     "c_p": "Écrivez-nous — nous vous ajouterons à la bêta. Questions et idées bienvenues.",
     "c_btn": "support@rulit.app",
