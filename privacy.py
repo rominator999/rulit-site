@@ -5,12 +5,12 @@ P = {
     "en": {
         "title": "Rulit — Privacy policy",
         "h1": "Privacy policy",
-        "updated": "Effective date: 18 December 2026",
+        "updated": "Effective date: 22 December 2026",
         "summary_h": "In short",
         "summary": [
             "Your cars, fill-ups, repairs and photos are stored on your phone.",
-            "No account, no name, no e-mail. No ads, no analytics, no tracking. We never sell data.",
-            "Data leaves your phone only for features you use: family sync, AI reading of photos, update checks.",
+            "No account, no name, no e-mail. No ads and no ad tracking. We never sell data.",
+            "Your cars and photos leave the phone only for features you use: family sync and AI reading. Besides that, only short technical data is sent, described below.",
         ],
         "sections": [
             ("Who we are", [
@@ -24,6 +24,9 @@ P = {
             ("Camera and microphone", [
                 "The camera is used only when you scan the odometer, a pump display, a receipt or a QR code. Digits and QR codes are recognised on the phone.",
                 "Voice input uses the speech recognition built into Android (provided by Google or your phone's maker). Rulit receives only the recognised text, never the audio.",
+            ]),
+            ("Google ML Kit", [
+                "Digits, text and QR codes are recognised on the phone by Google ML Kit. The pictures are not sent to Google for this. ML Kit itself sends Google technical diagnostics and usage statistics: phone model, Android and app version, speed and errors of recognition, and identifiers of the device or installation. Google describes this on its <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\">ML Kit data page</a>.",
             ]),
             ("AI reading of photos and phrases", [
                 "When on-phone recognition is not enough, or when you choose a photo from the gallery or scan a receipt, Rulit sends that one photo (or the recognised phrase) to Google's Gemini model through Firebase AI Logic and gets back the numbers it found.",
@@ -47,7 +50,7 @@ P = {
             ]),
             ("What we don't do", [
                 ["No advertising and no advertising IDs.",
-                 "No analytics or tracking SDKs, no location access, no access to contacts.",
+                 "No analytics of our own about what you do in the app, no tracking across other apps or websites, no location access, no access to contacts.",
                  "We don't sell or rent data and don't share it with anyone except the services named above (Google Firebase and Gemini, GitHub, Cloudflare)."],
             ]),
             ("The rulit.app website", [
@@ -56,7 +59,7 @@ P = {
             ("Keeping and deleting data", [
                 "Data on your phone stays until you delete it or uninstall the app.",
                 "Synced garage data stays on the server until you ask us to delete it. Beta technical records are deleted when the beta ends.",
-                "To delete everything we hold about your phone, write to <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> with the phone ID shown in the app's Settings; for a family garage, write from the master phone's owner. We will delete it within 30 days.",
+                "To delete everything we hold about your phone, write to <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> with the phone ID shown in the app's Settings; for a family garage, write from the master phone's owner. We will delete it within 30 days. Step by step: <a href=\"../delete/\">delete your data</a>.",
             ]),
             ("Security", [
                 "All connections use encryption (HTTPS). Access to synced data is checked on the server by security rules: only phones of a garage can read it.",
@@ -73,13 +76,13 @@ P = {
     "ru": {
         "title": "Rulit — Политика конфиденциальности",
         "h1": "Политика конфиденциальности",
-        "updated": "Действует с 18 декабря 2026 года",
+        "updated": "Действует с 22 декабря 2026 года",
         "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
             "Ваши машины, заправки, ремонты и фото хранятся на вашем телефоне.",
-            "Без аккаунта, имени и почты. Без рекламы, аналитики и слежки. Данные мы никому не продаём.",
-            "Данные покидают телефон только для функций, которыми вы пользуетесь: синхронизация, чтение фото ИИ, проверка обновлений.",
+            "Без аккаунта, имени и почты. Без рекламы и рекламной слежки. Данные мы никому не продаём.",
+            "Машины и фото покидают телефон только для функций, которыми вы пользуетесь: синхронизация и чтение ИИ. Кроме этого отправляются только короткие технические данные, они описаны ниже.",
         ],
         "sections": [
             ("Кто мы", [
@@ -93,6 +96,9 @@ P = {
             ("Камера и микрофон", [
                 "Камера включается только когда вы сканируете пробег, табло колонки, чек или QR-код. Цифры и QR-коды распознаются на телефоне.",
                 "Голосовой ввод использует встроенное распознавание речи Android (от Google или производителя телефона). Rulit получает только распознанный текст, а не запись голоса.",
+            ]),
+            ("Google ML Kit", [
+                "Цифры, текст и QR-коды распознаёт на телефоне модуль Google ML Kit. Сами снимки для этого в Google не отправляются. Но ML Kit передаёт Google техническую диагностику и статистику использования: модель телефона, версии Android и приложения, скорость и ошибки распознавания, идентификаторы устройства или установки. Подробности — на <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\">странице Google о данных ML Kit</a>.",
             ]),
             ("Чтение фото и фраз с помощью ИИ", [
                 "Если распознавания на телефоне не хватило, или вы выбрали фото из галереи, или сканируете чек, Rulit отправляет это одно фото (или распознанную фразу) модели Google Gemini через Firebase AI Logic и получает обратно найденные числа.",
@@ -116,7 +122,7 @@ P = {
             ]),
             ("Чего мы не делаем", [
                 ["Никакой рекламы и рекламных идентификаторов.",
-                 "Никаких SDK аналитики и слежки, доступа к местоположению и контактам.",
+                 "Мы не ведём собственной аналитики ваших действий в приложении, не отслеживаем вас в других приложениях и на сайтах, не запрашиваем местоположение и контакты.",
                  "Мы не продаём и не сдаём данные и не передаём их никому, кроме названных выше сервисов (Google Firebase и Gemini, GitHub, Cloudflare)."],
             ]),
             ("Сайт rulit.app", [
@@ -125,7 +131,7 @@ P = {
             ("Хранение и удаление данных", [
                 "Данные на телефоне хранятся, пока вы их не удалите или не удалите приложение.",
                 "Данные синхронизированного гаража хранятся на сервере, пока вы не попросите их удалить. Технические записи беты удаляются после её окончания.",
-                "Чтобы удалить всё, что у нас есть о вашем телефоне, напишите на <a href=\"mailto:support@rulit.app?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5\">support@rulit.app</a> и укажите идентификатор телефона из настроек приложения; данные семейного гаража удаляем по просьбе владельца телефона-мастера. Мы удалим данные в течение 30 дней.",
+                "Чтобы удалить всё, что у нас есть о вашем телефоне, напишите на <a href=\"mailto:support@rulit.app?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5\">support@rulit.app</a> и укажите идентификатор телефона из настроек приложения; данные семейного гаража удаляем по просьбе владельца телефона-мастера. Мы удалим данные в течение 30 дней. По шагам: <a href=\"../delete/\">удаление данных</a>.",
             ]),
             ("Безопасность", [
                 "Все соединения шифруются (HTTPS). Доступ к синхронизированным данным проверяется на сервере правилами безопасности: читать их могут только телефоны гаража.",

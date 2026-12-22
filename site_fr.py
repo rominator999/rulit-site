@@ -40,13 +40,13 @@ NOTE = "Ceci est une traduction. En cas de divergence, la version anglaise fait 
 PRIVACY = {
     "title": "Rulit — Politique de confidentialité",
     "h1": "Politique de confidentialité",
-    "updated": "En vigueur depuis le 18 décembre 2026",
+    "updated": "En vigueur depuis le 22 décembre 2026",
     "note": NOTE,
     "summary_h": "En bref",
     "summary": [
         "Vos voitures, pleins, réparations et photos sont stockés sur votre téléphone.",
-        "Pas de compte, pas de nom, pas d'e-mail. Ni publicité, ni statistiques, ni pistage. Nous ne vendons jamais de données.",
-        "Les données ne quittent le téléphone que pour les fonctions que vous utilisez : synchronisation, lecture des photos par l'IA, vérification des mises à jour.",
+        "Pas de compte, pas de nom, pas d'e-mail. Ni publicité, ni pistage publicitaire. Nous ne vendons jamais de données.",
+        "Vos voitures et vos photos ne quittent le téléphone que pour les fonctions que vous utilisez : synchronisation et lecture par l'IA. En dehors de cela, seules de courtes données techniques sont envoyées ; elles sont décrites plus bas.",
     ],
     "sections": [
         ("Qui sommes-nous", [
@@ -60,6 +60,9 @@ PRIVACY = {
         ("Appareil photo et micro", [
             "L'appareil photo ne sert que lorsque vous scannez le compteur, l'afficheur d'une pompe, une facture ou un code QR. Les chiffres et les codes QR sont reconnus sur le téléphone.",
             "La saisie vocale utilise la reconnaissance vocale intégrée d'Android (fournie par Google ou le fabricant du téléphone). Rulit ne reçoit que le texte reconnu, jamais l'audio.",
+        ]),
+        ("Google ML Kit", [
+            "Les chiffres, le texte et les codes QR sont reconnus sur le téléphone par Google ML Kit. Les images ne sont pas envoyées à Google pour cela. ML Kit transmet toutefois à Google des diagnostics techniques et des statistiques d'utilisation : modèle du téléphone, versions d'Android et de l'application, vitesse et erreurs de reconnaissance, identifiants de l'appareil ou de l'installation. Détails sur la <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\">page de Google consacrée à ML Kit</a>.",
         ]),
         ("Lecture des photos et des phrases par l'IA", [
             "Quand la reconnaissance sur le téléphone ne suffit pas, ou quand vous choisissez une photo de la galerie ou scannez une facture, Rulit envoie cette seule photo (ou la phrase reconnue) au modèle Gemini de Google via Firebase AI Logic et reçoit les chiffres trouvés.",
@@ -83,7 +86,7 @@ PRIVACY = {
         ]),
         ("Ce que nous ne faisons pas", [
             ["Pas de publicité ni d'identifiant publicitaire.",
-             "Pas de SDK de statistiques ou de pistage, pas d'accès à la localisation ni aux contacts.",
+             "Pas de statistiques de notre part sur ce que vous faites dans l'application, pas de pistage dans d'autres applications ou sites, pas d'accès à la localisation ni aux contacts.",
              "Nous ne vendons ni ne louons de données et ne les partageons avec personne d'autre que les services cités plus haut (Google Firebase et Gemini, GitHub, Cloudflare)."],
         ]),
         ("Le site rulit.app", [
@@ -92,7 +95,7 @@ PRIVACY = {
         ("Conservation et suppression", [
             "Les données du téléphone restent jusqu'à ce que vous les supprimiez ou désinstalliez l'application.",
             "Les données synchronisées d'un garage restent sur le serveur jusqu'à ce que vous nous demandiez de les supprimer. Les relevés techniques de la bêta sont supprimés à la fin de la bêta.",
-            "Pour supprimer tout ce que nous détenons sur votre téléphone, écrivez à <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> en indiquant l'identifiant du téléphone affiché dans les réglages de l'application ; pour un garage familial, la demande doit venir du propriétaire du téléphone maître. Nous les supprimerons sous 30 jours.",
+            "Pour supprimer tout ce que nous détenons sur votre téléphone, écrivez à <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> en indiquant l'identifiant du téléphone affiché dans les réglages de l'application ; pour un garage familial, la demande doit venir du propriétaire du téléphone maître. Nous les supprimerons sous 30 jours. Étape par étape : <a href=\"../delete/\">supprimer vos données</a>.",
         ]),
         ("Sécurité", [
             "Toutes les connexions sont chiffrées (HTTPS). L'accès aux données synchronisées est contrôlé sur le serveur par des règles de sécurité : seuls les téléphones d'un garage peuvent les lire.",

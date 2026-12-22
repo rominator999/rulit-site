@@ -90,6 +90,7 @@ T = {
 
 
 import site_fr, site_es, site_ar  # noqa: E402
+from delete_page import D
 from privacy import P  # noqa: E402
 from terms import TERMS  # noqa: E402
 
@@ -100,6 +101,7 @@ HOME = {"en": T["en"], "ru": T["ru"], "fr": site_fr.HOME, "es": site_es.HOME, "a
 DOCS = {
     "privacy": {"en": P["en"], "ru": P["ru"], "fr": site_fr.PRIVACY, "es": site_es.PRIVACY, "ar": site_ar.PRIVACY},
     "terms": {"en": TERMS["en"], "ru": TERMS["ru"], "fr": site_fr.TERMS, "es": site_es.TERMS, "ar": site_ar.TERMS},
+    "delete": D,
 }
 
 
@@ -277,4 +279,4 @@ if __name__ == "__main__":
         for slug in DOCS:
             (base / slug).mkdir(exist_ok=True)
             (base / slug / "index.html").write_text(doc_page(slug, lang), encoding="utf-8")
-    print("built", ", ".join(l for l, _ in LANGS), "× home, privacy, terms")
+    print("built", ", ".join(l for l, _ in LANGS), "× home, privacy, terms, delete")

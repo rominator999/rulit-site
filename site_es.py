@@ -40,13 +40,13 @@ NOTE = "Esta es una traducción. En caso de discrepancia, prevalece la versión 
 PRIVACY = {
     "title": "Rulit — Política de privacidad",
     "h1": "Política de privacidad",
-    "updated": "Vigente desde el 18 de diciembre de 2026",
+    "updated": "Vigente desde el 22 de diciembre de 2026",
     "note": NOTE,
     "summary_h": "En resumen",
     "summary": [
         "Tus coches, repostajes, reparaciones y fotos se guardan en tu teléfono.",
-        "Sin cuenta, sin nombre, sin correo. Sin anuncios, sin analíticas, sin rastreo. Nunca vendemos datos.",
-        "Los datos solo salen del teléfono para las funciones que usas: sincronización, lectura de fotos con IA y comprobación de actualizaciones.",
+        "Sin cuenta, sin nombre, sin correo. Sin anuncios ni rastreo publicitario. Nunca vendemos datos.",
+        "Tus coches y fotos solo salen del teléfono para las funciones que usas: sincronización y lectura con IA. Aparte de eso, solo se envían breves datos técnicos, descritos más abajo.",
     ],
     "sections": [
         ("Quiénes somos", [
@@ -60,6 +60,9 @@ PRIVACY = {
         ("Cámara y micrófono", [
             "La cámara solo se usa cuando escaneas el cuentakilómetros, la pantalla de un surtidor, una factura o un código QR. Los números y los códigos QR se reconocen en el teléfono.",
             "La entrada por voz usa el reconocimiento de voz integrado en Android (de Google o del fabricante del teléfono). Rulit solo recibe el texto reconocido, nunca el audio.",
+        ]),
+        ("Google ML Kit", [
+            "Google ML Kit reconoce los números, el texto y los códigos QR en el teléfono. Las imágenes no se envían a Google para ello. No obstante, ML Kit transmite a Google diagnósticos técnicos y estadísticas de uso: modelo del teléfono, versiones de Android y de la app, velocidad y errores de reconocimiento, e identificadores del dispositivo o de la instalación. Más detalles en la <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\">página de Google sobre los datos de ML Kit</a>.",
         ]),
         ("Lectura de fotos y frases con IA", [
             "Cuando el reconocimiento en el teléfono no basta, o cuando eliges una foto de la galería o escaneas una factura, Rulit envía esa única foto (o la frase reconocida) al modelo Gemini de Google a través de Firebase AI Logic y recibe los números encontrados.",
@@ -83,7 +86,7 @@ PRIVACY = {
         ]),
         ("Lo que no hacemos", [
             ["Sin publicidad ni identificadores publicitarios.",
-             "Sin SDK de analíticas o rastreo, sin acceso a la ubicación ni a los contactos.",
+             "Sin analíticas propias sobre lo que haces en la app, sin rastreo en otras apps o sitios web, sin acceso a la ubicación ni a los contactos.",
              "No vendemos ni alquilamos datos ni los compartimos con nadie, salvo los servicios mencionados arriba (Google Firebase y Gemini, GitHub, Cloudflare)."],
         ]),
         ("El sitio web rulit.app", [
@@ -92,7 +95,7 @@ PRIVACY = {
         ("Conservación y borrado", [
             "Los datos del teléfono se conservan hasta que los borres o desinstales la app.",
             "Los datos sincronizados de un garaje permanecen en el servidor hasta que nos pidas borrarlos. Los registros técnicos de la beta se borran al terminar la beta.",
-            "Para borrar todo lo que tenemos sobre tu teléfono, escribe a <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> indicando el identificador del teléfono que aparece en los ajustes de la app; en un garaje familiar, la solicitud debe venir del propietario del teléfono maestro. Los borraremos en un plazo de 30 días.",
+            "Para borrar todo lo que tenemos sobre tu teléfono, escribe a <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> indicando el identificador del teléfono que aparece en los ajustes de la app; en un garaje familiar, la solicitud debe venir del propietario del teléfono maestro. Los borraremos en un plazo de 30 días. Paso a paso: <a href=\"../delete/\">eliminar tus datos</a>.",
         ]),
         ("Seguridad", [
             "Todas las conexiones están cifradas (HTTPS). El acceso a los datos sincronizados se comprueba en el servidor mediante reglas de seguridad: solo los teléfonos de un garaje pueden leerlos.",
