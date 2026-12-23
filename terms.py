@@ -46,7 +46,7 @@ TERMS = {
                 "Some features, such as AI reading, have daily limits per phone so that the app can stay free. We may change limits and features, especially during the beta.",
             ]),
             ("Other services", [
-                "Rulit uses services of other companies: Google Firebase and Gemini, Android speech recognition, GitHub (updates) and Cloudflare (website). Their own terms also apply when you use these features.",
+                "Rulit uses services of other companies: Google Firebase and Gemini, Android speech recognition, Google Play (updates) and Cloudflare (website). Their own terms also apply when you use these features.",
             ]),
             ("Paid features", [
                 "Rulit is free now. If paid features appear, their price and what they include will be shown in Google Play before you pay. Payments and refunds follow Google Play's rules.",
@@ -117,7 +117,7 @@ TERMS = {
                 "У некоторых функций, например чтения ИИ, есть дневные лимиты на телефон — так приложение может оставаться бесплатным. Мы можем менять лимиты и функции, особенно во время беты.",
             ]),
             ("Сервисы других компаний", [
-                "Rulit использует сервисы других компаний: Google Firebase и Gemini, распознавание речи Android, GitHub (обновления) и Cloudflare (сайт). Когда вы пользуетесь этими функциями, действуют и их условия.",
+                "Rulit использует сервисы других компаний: Google Firebase и Gemini, распознавание речи Android, Google Play (обновления) и Cloudflare (сайт). Когда вы пользуетесь этими функциями, действуют и их условия.",
             ]),
             ("Платные функции", [
                 "Сейчас Rulit бесплатный. Если появятся платные функции, их цена и состав будут показаны в Google Play до оплаты. Оплата и возврат денег — по правилам Google Play.",

@@ -40,7 +40,7 @@ NOTE = "Esta es una traducción. En caso de discrepancia, prevalece la versión 
 PRIVACY = {
     "title": "Rulit — Política de privacidad",
     "h1": "Política de privacidad",
-    "updated": "Vigente desde el 22 de diciembre de 2026",
+    "updated": "Vigente desde el 23 de diciembre de 2026",
     "note": NOTE,
     "summary_h": "En resumen",
     "summary": [
@@ -81,13 +81,13 @@ PRIVACY = {
             "Mientras Rulit está en beta, cada teléfono envía un breve registro técnico: modelo del teléfono, versión de Android, versión de la app, número de coches, estado de la sincronización y último error. Solo lo usamos para ayudar a los probadores y corregir problemas. No contiene datos de los coches.",
         ]),
         ("Actualizaciones e informes de problemas", [
-            "Para comprobar si hay una versión nueva, la app contacta con GitHub (github.com), que ve tu dirección IP como cualquier sitio web.",
+            "Las actualizaciones llegan de Google Play. Solo las versiones de prueba antiguas (0.6.11 y anteriores), instaladas fuera de Google Play, buscan una versión nueva en GitHub (github.com), que ve tu dirección IP como cualquier sitio web.",
             "Los informes de problemas se abren en tu app de correo. Ves el texto y decides si lo envías a support@rulit.app. Solo usamos tu correo para responderte.",
         ]),
         ("Lo que no hacemos", [
             ["Sin publicidad ni identificadores publicitarios.",
              "Sin analíticas propias sobre lo que haces en la app, sin rastreo en otras apps o sitios web, sin acceso a la ubicación ni a los contactos.",
-             "No vendemos ni alquilamos datos ni los compartimos con nadie, salvo los servicios mencionados arriba (Google Firebase y Gemini, GitHub, Cloudflare)."],
+             "No vendemos ni alquilamos datos ni los compartimos con nadie, salvo los servicios mencionados arriba (Google Firebase y Gemini, Cloudflare y, para las versiones de prueba antiguas, GitHub)."],
         ]),
         ("El sitio web rulit.app", [
             "El sitio no usa cookies, analíticas ni fuentes externas. Lo sirve Cloudflare, que trata tu dirección IP para mostrar las páginas y proteger el sitio. Si eliges un idioma, tu navegador lo recuerda localmente.",
@@ -155,7 +155,7 @@ TERMS = {
             "Algunas funciones, como la lectura con IA, tienen límites diarios por teléfono para que la app pueda seguir siendo gratuita. Podemos cambiar los límites y las funciones, sobre todo durante la beta.",
         ]),
         ("Servicios de terceros", [
-            "Rulit usa servicios de otras empresas: Google Firebase y Gemini, el reconocimiento de voz de Android, GitHub (actualizaciones) y Cloudflare (sitio web). Cuando usas esas funciones, también se aplican sus propias condiciones.",
+            "Rulit usa servicios de otras empresas: Google Firebase y Gemini, el reconocimiento de voz de Android, Google Play (actualizaciones) y Cloudflare (sitio web). Cuando usas esas funciones, también se aplican sus propias condiciones.",
         ]),
         ("Funciones de pago", [
             "Rulit es gratis por ahora. Si aparecen funciones de pago, su precio y lo que incluyen se mostrarán en Google Play antes de pagar. Los pagos y reembolsos siguen las reglas de Google Play.",

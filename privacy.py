@@ -5,7 +5,7 @@ P = {
     "en": {
         "title": "Rulit — Privacy policy",
         "h1": "Privacy policy",
-        "updated": "Effective date: 22 December 2026",
+        "updated": "Effective date: 23 December 2026",
         "summary_h": "In short",
         "summary": [
             "Your cars, fill-ups, repairs and photos are stored on your phone.",
@@ -45,13 +45,13 @@ P = {
                 "While Rulit is in beta, each phone sends a short technical record: phone model, Android version, app version, number of cars, sync status and the last sync error. We use it only to help testers and fix problems. It contains no car data.",
             ]),
             ("Updates and problem reports", [
-                "To check for a new version, the app contacts GitHub (github.com), which sees your IP address as with any website.",
+                "Updates come from Google Play. Only old test versions (0.6.11 and earlier), installed outside Google Play, check for a new version on GitHub (github.com), which sees your IP address as with any website.",
                 "Problem reports open in your e-mail app. You see the text and decide whether to send it to support@rulit.app. We use your e-mail only to answer you.",
             ]),
             ("What we don't do", [
                 ["No advertising and no advertising IDs.",
                  "No analytics of our own about what you do in the app, no tracking across other apps or websites, no location access, no access to contacts.",
-                 "We don't sell or rent data and don't share it with anyone except the services named above (Google Firebase and Gemini, GitHub, Cloudflare)."],
+                 "We don't sell or rent data and don't share it with anyone except the services named above (Google Firebase and Gemini, Cloudflare, and GitHub for old test versions)."],
             ]),
             ("The rulit.app website", [
                 "The website has no cookies, analytics or external fonts. It is served by Cloudflare, which processes your IP address to deliver pages and protect the site. If you pick a language, your browser remembers the choice locally.",
@@ -76,7 +76,7 @@ P = {
     "ru": {
         "title": "Rulit — Политика конфиденциальности",
         "h1": "Политика конфиденциальности",
-        "updated": "Действует с 22 декабря 2026 года",
+        "updated": "Действует с 23 декабря 2026 года",
         "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
@@ -117,13 +117,13 @@ P = {
                 "Пока Rulit в бета-версии, каждый телефон отправляет короткую техническую запись: модель телефона, версию Android и приложения, число машин, состояние синхронизации и последнюю ошибку. Она нужна только чтобы помогать тестерам и исправлять ошибки. Данных о машинах в ней нет.",
             ]),
             ("Обновления и сообщения о проблемах", [
-                "Чтобы проверить новую версию, приложение обращается к GitHub (github.com), который, как любой сайт, видит ваш IP-адрес.",
+                "Обновления приходят из Google Play. Только старые тестовые версии (0.6.11 и раньше), установленные не из Google Play, проверяют новую версию на GitHub (github.com), который, как любой сайт, видит ваш IP-адрес.",
                 "Сообщение о проблеме открывается в вашем почтовом приложении. Вы видите текст и сами решаете, отправлять ли его на support@rulit.app. Вашу почту мы используем только для ответа.",
             ]),
             ("Чего мы не делаем", [
                 ["Никакой рекламы и рекламных идентификаторов.",
                  "Мы не ведём собственной аналитики ваших действий в приложении, не отслеживаем вас в других приложениях и на сайтах, не запрашиваем местоположение и контакты.",
-                 "Мы не продаём и не сдаём данные и не передаём их никому, кроме названных выше сервисов (Google Firebase и Gemini, GitHub, Cloudflare)."],
+                 "Мы не продаём и не сдаём данные и не передаём их никому, кроме названных выше сервисов (Google Firebase и Gemini, Cloudflare, а для старых тестовых версий ещё GitHub)."],
             ]),
             ("Сайт rulit.app", [
                 "На сайте нет cookie, аналитики и внешних шрифтов. Его обслуживает Cloudflare, который обрабатывает ваш IP-адрес, чтобы показывать страницы и защищать сайт. Если вы выбрали язык, браузер запоминает выбор у себя.",
