@@ -270,6 +270,18 @@ def doc_page(slug: str, lang: str) -> str:
 """ + bottom(t, lang, d)
 
 
+def sitemap() -> str:
+    """All pages in all languages, each with its language versions (the same as the hreflang links in the pages)."""
+    urls = []
+    for slug in ["", *DOCS]:
+        tail = f"{slug}/" if slug else ""
+        alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="https://rulit.app/{prefix(l)}{tail}"/>\n' for l, _ in LANGS)
+        alts += f'    <xhtml:link rel="alternate" hreflang="x-default" href="https://rulit.app/{tail}"/>\n'
+        urls += [f"  <url>\n    <loc>https://rulit.app/{prefix(l)}{tail}</loc>\n{alts}  </url>\n" for l, _ in LANGS]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(urls) + "</urlset>\n")
+
+
 if __name__ == "__main__":
     root = Path(__file__).parent
     for lang, _ in LANGS:
@@ -279,4 +291,6 @@ if __name__ == "__main__":
         for slug in DOCS:
             (base / slug).mkdir(exist_ok=True)
             (base / slug / "index.html").write_text(doc_page(slug, lang), encoding="utf-8")
+    (root / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+    (root / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://rulit.app/sitemap.xml\n", encoding="utf-8")
     print("built", ", ".join(l for l, _ in LANGS), "× home, privacy, terms, delete")
