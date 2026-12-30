@@ -75,14 +75,22 @@ PRIVACY = {
         ]),
         ("Synchronisation familiale (facultative)", [
             "Si vous créez un garage familial ou en rejoignez un avec un code QR, les données du garage — voitures, enregistrements, rappels et photos de factures compressées — sont stockées dans Google Cloud Firestore afin que chaque téléphone du garage voie les mêmes données.",
-            "Seuls les téléphones membres de ce garage peuvent les lire. Le téléphone maître du garage peut retirer des membres ; un conducteur peut quitter le garage à tout moment. Les données du téléphone restent lorsque la synchronisation s'arrête.",
+            "Seuls les téléphones membres de ce garage peuvent les lire. Le téléphone principal du garage peut retirer des membres ; un conducteur peut quitter le garage à tout moment. Les données du téléphone restent lorsque la synchronisation s'arrête.",
+        ]),
+        ("Copies sur votre Google Drive (facultatif)", [
+            "Si vous vous connectez avec Google, Rulit enregistre des copies de ses données — voitures, entrées, photos, paramètres — dans un dossier d'application masqué de votre propre Google Drive. L'application ne voit que ce dossier et ses copies, pas vos autres fichiers.",
+            "Les copies vont directement de votre téléphone à votre Google Drive. Nous ne les recevons pas et ne pouvons pas les ouvrir. Votre nom, votre e-mail et votre mot de passe Google ne nous sont pas envoyés.",
+            "Vous pouvez vous déconnecter ou supprimer ces copies à tout moment dans l'application : Menu → Sauvegarde. Vous pouvez aussi retirer l'accès de Rulit dans votre compte Google.",
+            "Rulit utilise les informations reçues des API Google conformément aux <a href=\"https://developers.google.com/terms/api-services-user-data-policy\">règles de Google sur les données utilisateur</a>.",
         ]),
         ("Informations techniques pendant la bêta", [
             "Pendant la bêta de Rulit, chaque téléphone envoie un court relevé technique : modèle du téléphone, version d'Android, version de l'application, nombre de voitures, état de la synchronisation et dernière erreur. Il sert uniquement à aider les testeurs et à corriger les problèmes. Il ne contient aucune donnée sur les voitures.",
+            "Elle indique aussi si les copies Google Drive sont activées, la date de la dernière et la raison d'un échec éventuel — pas votre compte Google.",
         ]),
         ("Mises à jour et signalements", [
             "Les mises à jour viennent de Google Play. Seules les anciennes versions de test (0.6.11 et antérieures), installées hors de Google Play, cherchent une nouvelle version sur GitHub (github.com), qui voit votre adresse IP comme n'importe quel site.",
             "Les signalements de problème s'ouvrent dans votre application de messagerie. Vous voyez le texte et décidez de l'envoyer ou non à support@rulit.app. Nous n'utilisons votre e-mail que pour vous répondre.",
+            "Les dernières phrases dictées (texte seul) ou une photo du scanner ne sont jointes que si vous envoyez un signalement depuis la fenêtre de la voix ou du scanner sans les retirer ; le lieu et l'heure sont effacés de la photo.",
         ]),
         ("Ce que nous ne faisons pas", [
             ["Pas de publicité ni d'identifiant publicitaire.",
@@ -95,7 +103,7 @@ PRIVACY = {
         ("Conservation et suppression", [
             "Les données du téléphone restent jusqu'à ce que vous les supprimiez ou désinstalliez l'application.",
             "Les données synchronisées d'un garage restent sur le serveur jusqu'à ce que vous nous demandiez de les supprimer. Les relevés techniques de la bêta sont supprimés à la fin de la bêta.",
-            "Pour supprimer tout ce que nous détenons sur votre téléphone, écrivez à <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> en indiquant l'identifiant du téléphone affiché dans les réglages de l'application ; pour un garage familial, la demande doit venir du propriétaire du téléphone maître. Nous les supprimerons sous 30 jours. Étape par étape : <a href=\"../delete/\">supprimer vos données</a>.",
+            "Pour supprimer tout ce que nous détenons sur votre téléphone, écrivez à <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> en indiquant l'identifiant du téléphone affiché dans les réglages de l'application ; pour un garage familial, la demande doit venir du propriétaire du téléphone principal. Nous les supprimerons sous 30 jours. Étape par étape : <a href=\"../delete/\">supprimer vos données</a>.",
         ]),
         ("Sécurité", [
             "Toutes les connexions sont chiffrées (HTTPS). L'accès aux données synchronisées est contrôlé sur le serveur par des règles de sécurité : seuls les téléphones d'un garage peuvent les lire.",
@@ -149,7 +157,7 @@ TERMS = {
             "Tout ce que vous saisissez vous appartient. Les sauvegardes relèvent de votre responsabilité : si le téléphone est perdu ou réinitialisé, nous ne pouvons pas restaurer les données qui n'ont été ni sauvegardées ni synchronisées.",
         ]),
         ("Garage familial", [
-            "Le téléphone qui crée un garage en est le maître. Il décide qui le rejoint et peut retirer des téléphones. Ne montrez le code QR du garage qu'à des personnes de confiance : tous les membres voient toutes ses voitures et tous ses enregistrements.",
+            "Le téléphone qui crée un garage en est le principal. Il décide qui le rejoint et peut retirer des téléphones. Ne montrez le code QR du garage qu'à des personnes de confiance : tous les membres voient toutes ses voitures et tous ses enregistrements.",
         ]),
         ("Usage raisonnable et limites", [
             "Certaines fonctions, comme la lecture par l'IA, ont des limites quotidiennes par téléphone afin que l'application reste gratuite. Nous pouvons modifier les limites et les fonctions, surtout pendant la bêta.",

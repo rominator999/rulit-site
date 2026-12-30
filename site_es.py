@@ -75,14 +75,22 @@ PRIVACY = {
         ]),
         ("Sincronización familiar (opcional)", [
             "Si creas un garaje familiar o te unes a uno con un código QR, los datos del garaje —coches, registros, avisos y fotos de facturas comprimidas— se guardan en Google Cloud Firestore para que todos los teléfonos del garaje vean los mismos datos.",
-            "Solo los teléfonos miembros de ese garaje pueden leerlos. El teléfono maestro del garaje puede quitar miembros; un conductor puede salir del garaje en cualquier momento. Los datos del teléfono se conservan al detener la sincronización.",
+            "Solo los teléfonos miembros de ese garaje pueden leerlos. El teléfono principal del garaje puede quitar miembros; un conductor puede salir del garaje en cualquier momento. Los datos del teléfono se conservan al detener la sincronización.",
+        ]),
+        ("Copias en tu Google Drive (opcional)", [
+            "Si inicias sesión con Google, Rulit guarda copias de sus datos — coches, registros, fotos, ajustes — en una carpeta de aplicación oculta de tu propio Google Drive. La app solo ve esa carpeta con sus copias, no tus otros archivos.",
+            "Las copias van directamente de tu teléfono a tu Google Drive. No las recibimos ni podemos abrirlas. Tu nombre, correo y contraseña de Google no se nos envían.",
+            "Puedes cerrar sesión o borrar estas copias en cualquier momento en la app: Menú → Copia de seguridad. También puedes retirar el acceso de Rulit en tu cuenta de Google.",
+            "Rulit usa la información recibida de las API de Google según la <a href=\"https://developers.google.com/terms/api-services-user-data-policy\">política de datos de usuario de Google</a>.",
         ]),
         ("Información técnica durante la beta", [
             "Mientras Rulit está en beta, cada teléfono envía un breve registro técnico: modelo del teléfono, versión de Android, versión de la app, número de coches, estado de la sincronización y último error. Solo lo usamos para ayudar a los probadores y corregir problemas. No contiene datos de los coches.",
+            "También indica si las copias en Google Drive están activadas, cuándo se hizo la última y por qué falló, si falló; no tu cuenta de Google.",
         ]),
         ("Actualizaciones e informes de problemas", [
             "Las actualizaciones llegan de Google Play. Solo las versiones de prueba antiguas (0.6.11 y anteriores), instaladas fuera de Google Play, buscan una versión nueva en GitHub (github.com), que ve tu dirección IP como cualquier sitio web.",
             "Los informes de problemas se abren en tu app de correo. Ves el texto y decides si lo envías a support@rulit.app. Solo usamos tu correo para responderte.",
+            "Las últimas frases dictadas (solo texto) o una foto del escáner se adjuntan solo si envías un informe desde la ventana de voz o del escáner y no las quitas; de la foto se eliminan los datos de lugar y hora.",
         ]),
         ("Lo que no hacemos", [
             ["Sin publicidad ni identificadores publicitarios.",
@@ -95,7 +103,7 @@ PRIVACY = {
         ("Conservación y borrado", [
             "Los datos del teléfono se conservan hasta que los borres o desinstales la app.",
             "Los datos sincronizados de un garaje permanecen en el servidor hasta que nos pidas borrarlos. Los registros técnicos de la beta se borran al terminar la beta.",
-            "Para borrar todo lo que tenemos sobre tu teléfono, escribe a <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> indicando el identificador del teléfono que aparece en los ajustes de la app; en un garaje familiar, la solicitud debe venir del propietario del teléfono maestro. Los borraremos en un plazo de 30 días. Paso a paso: <a href=\"../delete/\">eliminar tus datos</a>.",
+            "Para borrar todo lo que tenemos sobre tu teléfono, escribe a <a href=\"mailto:support@rulit.app?subject=Delete%20my%20data\">support@rulit.app</a> indicando el identificador del teléfono que aparece en los ajustes de la app; en un garaje familiar, la solicitud debe venir del propietario del teléfono principal. Los borraremos en un plazo de 30 días. Paso a paso: <a href=\"../delete/\">eliminar tus datos</a>.",
         ]),
         ("Seguridad", [
             "Todas las conexiones están cifradas (HTTPS). El acceso a los datos sincronizados se comprueba en el servidor mediante reglas de seguridad: solo los teléfonos de un garaje pueden leerlos.",
@@ -149,7 +157,7 @@ TERMS = {
             "Todo lo que introduces te pertenece. Las copias de seguridad son responsabilidad tuya: si el teléfono se pierde o se restablece, no podemos recuperar los datos que no estaban respaldados ni sincronizados.",
         ]),
         ("Garaje familiar", [
-            "El teléfono que crea un garaje es su maestro. Decide quién se une y puede quitar teléfonos. Muestra el código QR del garaje solo a personas de confianza: todos los miembros ven todos sus coches y registros.",
+            "El teléfono que crea un garaje es el principal. Decide quién se une y puede quitar teléfonos. Muestra el código QR del garaje solo a personas de confianza: todos los miembros ven todos sus coches y registros.",
         ]),
         ("Uso razonable y límites", [
             "Algunas funciones, como la lectura con IA, tienen límites diarios por teléfono para que la app pueda seguir siendo gratuita. Podemos cambiar los límites y las funciones, sobre todo durante la beta.",

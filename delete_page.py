@@ -21,7 +21,7 @@ D = {
                 "the anonymous ID of your phone;",
                 "the technical record of the beta: phone model, versions, sync status and last error;",
                 "if you ask for a family garage: its cars, records, reminders and receipt photos on our server.",
-            ], "To protect the other members, a garage is deleted only at the request of the owner of its main (master) phone. If you joined someone else's garage, you can leave it yourself: Menu → Sync."]),
+            ], "To protect the other members, a garage is deleted only at the request of the owner of its main phone. If you joined someone else's garage, you can leave it yourself: Menu → Sync."]),
             ("What stays", [[
                 "data on your phone and on the other phones of the garage. To remove it, uninstall Rulit;",
                 "backup files in the Download/Rulit folder. Delete them yourself;",
@@ -47,7 +47,7 @@ D = {
                 "анонимный идентификатор вашего телефона;",
                 "техническую запись беты: модель телефона, версии, состояние синхронизации и последнюю ошибку;",
                 "если вы просите удалить семейный гараж — его машины, записи, напоминания и фото чеков на нашем сервере.",
-            ], "Чтобы защитить остальных участников, гараж удаляем только по просьбе владельца главного телефона (мастера). Если вы подключились к чужому гаражу, выйти из него можно самостоятельно: Меню → Синхронизация."]),
+            ], "Чтобы защитить остальных участников, гараж удаляем только по просьбе владельца главного телефона. Если вы подключились к чужому гаражу, выйти из него можно самостоятельно: Меню → Синхронизация."]),
             ("Что остаётся", [[
                 "данные на вашем телефоне и на других телефонах гаража. Чтобы убрать их, удалите Rulit;",
                 "файлы резервных копий в папке Download/Rulit. Их удаляете вы сами;",
@@ -73,7 +73,7 @@ D = {
                 "l'identifiant anonyme de votre téléphone ;",
                 "le relevé technique de la bêta : modèle du téléphone, versions, état de la synchronisation et dernière erreur ;",
                 "si vous le demandez pour un garage familial : ses voitures, enregistrements, rappels et photos de factures sur notre serveur.",
-            ], "Pour protéger les autres membres, un garage n'est supprimé qu'à la demande du propriétaire du téléphone maître. Si vous avez rejoint le garage de quelqu'un d'autre, vous pouvez le quitter vous-même depuis l'écran de synchronisation."]),
+            ], "Pour protéger les autres membres, un garage n'est supprimé qu'à la demande du propriétaire du téléphone principal. Si vous avez rejoint le garage de quelqu'un d'autre, vous pouvez le quitter vous-même depuis l'écran de synchronisation."]),
             ("Ce qui reste", [[
                 "les données sur votre téléphone et sur les autres téléphones du garage. Pour les effacer, désinstallez Rulit ;",
                 "les fichiers de sauvegarde du dossier Download/Rulit. C'est à vous de les supprimer ;",
@@ -99,7 +99,7 @@ D = {
                 "el identificador anónimo de tu teléfono;",
                 "el registro técnico de la beta: modelo del teléfono, versiones, estado de la sincronización y último error;",
                 "si lo pides para un garaje familiar: sus coches, registros, avisos y fotos de facturas en nuestro servidor.",
-            ], "Para proteger a los demás miembros, un garaje solo se elimina a petición del propietario del teléfono maestro. Si te uniste al garaje de otra persona, puedes salir tú mismo desde la pantalla de sincronización."]),
+            ], "Para proteger a los demás miembros, un garaje solo se elimina a petición del propietario del teléfono principal. Si te uniste al garaje de otra persona, puedes salir tú mismo desde la pantalla de sincronización."]),
             ("Qué permanece", [[
                 "los datos de tu teléfono y de los demás teléfonos del garaje. Para borrarlos, desinstala Rulit;",
                 "los archivos de copia de seguridad de la carpeta Download/Rulit. Debes borrarlos tú;",

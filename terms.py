@@ -40,7 +40,7 @@ TERMS = {
                 "Everything you enter belongs to you. You are responsible for keeping backups: if the phone is lost or reset, data that was not backed up or synced cannot be restored by us.",
             ]),
             ("Family garage", [
-                "The phone that creates a garage is its master. It decides who joins and can remove phones. Share the garage QR code only with people you trust: everyone in the garage sees all of its cars and records.",
+                "The phone that creates a garage is its main phone. It decides who joins and can remove phones. Share the garage QR code only with people you trust: everyone in the garage sees all of its cars and records.",
             ]),
             ("Fair use and limits", [
                 "Some features, such as AI reading, have daily limits per phone so that the app can stay free. We may change limits and features, especially during the beta.",
@@ -111,7 +111,7 @@ TERMS = {
                 "Всё, что вы вводите, принадлежит вам. Резервные копии — ваша ответственность: если телефон потерян или сброшен, данные без копии или синхронизации мы восстановить не сможем.",
             ]),
             ("Семейный гараж", [
-                "Телефон, создавший гараж, — его мастер. Он решает, кто подключается, и может убирать телефоны. Показывайте QR-код гаража только тем, кому доверяете: все участники гаража видят все его машины и записи.",
+                "Телефон, создавший гараж, — главный. Он решает, кто подключается, и может убирать телефоны. Показывайте QR-код гаража только тем, кому доверяете: все участники гаража видят все его машины и записи.",
             ]),
             ("Разумное использование и лимиты", [
                 "У некоторых функций, например чтения ИИ, есть дневные лимиты на телефон — так приложение может оставаться бесплатным. Мы можем менять лимиты и функции, особенно во время беты.",
