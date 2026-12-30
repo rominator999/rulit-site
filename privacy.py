@@ -5,7 +5,7 @@ P = {
     "en": {
         "title": "Rulit — Privacy policy",
         "h1": "Privacy policy",
-        "updated": "Effective date: 23 December 2026",
+        "updated": "Effective date: 30 December 2026",
         "summary_h": "In short",
         "summary": [
             "Your cars, fill-ups, repairs and photos are stored on your phone.",
@@ -84,7 +84,7 @@ P = {
     "ru": {
         "title": "Rulit — Политика конфиденциальности",
         "h1": "Политика конфиденциальности",
-        "updated": "Действует с 23 декабря 2026 года",
+        "updated": "Действует с 30 декабря 2026 года",
         "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [

@@ -40,7 +40,7 @@ NOTE = "Ceci est une traduction. En cas de divergence, la version anglaise fait 
 PRIVACY = {
     "title": "Rulit — Politique de confidentialité",
     "h1": "Politique de confidentialité",
-    "updated": "En vigueur depuis le 23 décembre 2026",
+    "updated": "En vigueur depuis le 30 décembre 2026",
     "note": NOTE,
     "summary_h": "En bref",
     "summary": [
@@ -121,7 +121,7 @@ PRIVACY = {
 TERMS = {
     "title": "Rulit — Conditions d'utilisation",
     "h1": "Conditions d'utilisation",
-    "updated": "En vigueur depuis le 18 décembre 2026",
+    "updated": "En vigueur depuis le 30 décembre 2026",
     "note": NOTE,
     "summary_h": "En bref",
     "summary": [

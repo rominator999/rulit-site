@@ -42,7 +42,7 @@ MAIL = '<a href="mailto:support@rulit.app" dir="ltr">support@rulit.app</a>'
 PRIVACY = {
     "title": "Rulit — سياسة الخصوصية",
     "h1": "سياسة الخصوصية",
-    "updated": "سارية اعتبارًا من 23 ديسمبر 2026",
+    "updated": "سارية اعتبارًا من 30 ديسمبر 2026",
     "note": NOTE,
     "summary_h": "باختصار",
     "summary": [
@@ -123,7 +123,7 @@ PRIVACY = {
 TERMS = {
     "title": "Rulit — شروط الاستخدام",
     "h1": "شروط الاستخدام",
-    "updated": "سارية اعتبارًا من 18 ديسمبر 2026",
+    "updated": "سارية اعتبارًا من 30 ديسمبر 2026",
     "note": NOTE,
     "summary_h": "باختصار",
     "summary": [

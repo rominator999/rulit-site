@@ -5,7 +5,7 @@ TERMS = {
     "en": {
         "title": "Rulit — Terms of use",
         "h1": "Terms of use",
-        "updated": "Effective date: 18 December 2026",
+        "updated": "Effective date: 30 December 2026",
         "summary_h": "In short",
         "summary": [
             "Rulit is free to use for your own cars and your family's.",
@@ -75,7 +75,7 @@ TERMS = {
     "ru": {
         "title": "Rulit — Условия использования",
         "h1": "Условия использования",
-        "updated": "Действуют с 18 декабря 2026 года",
+        "updated": "Действуют с 30 декабря 2026 года",
         "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
