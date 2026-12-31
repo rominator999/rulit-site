@@ -5,7 +5,7 @@ P = {
     "en": {
         "title": "Rulit — Privacy policy",
         "h1": "Privacy policy",
-        "updated": "Effective date: 30 December 2026",
+        "updated": "Effective date: 31 December 2026",
         "summary_h": "In short",
         "summary": [
             "Your cars, fill-ups, repairs and photos are stored on your phone.",
@@ -49,6 +49,7 @@ P = {
             ]),
             ("Technical information during the beta", [
                 "While Rulit is in beta, each phone sends a short technical record: phone model, Android version, app version, number of cars, sync status and the last sync error. We use it only to help testers and fix problems. It contains no car data.",
+                "It also counts how often each AI model answered, how fast, and whether you corrected its answer: only counters, no pictures, texts or numbers.",
                 "It also says whether Google Drive copies are on, when the last one was made and why it failed, if it did — not your Google account.",
             ]),
             ("Updates and problem reports", [
@@ -84,7 +85,7 @@ P = {
     "ru": {
         "title": "Rulit — Политика конфиденциальности",
         "h1": "Политика конфиденциальности",
-        "updated": "Действует с 30 декабря 2026 года",
+        "updated": "Действует с 31 декабря 2026 года",
         "note": "Это перевод. При расхождениях действует английская версия.",
         "summary_h": "Коротко",
         "summary": [
@@ -129,6 +130,7 @@ P = {
             ]),
             ("Техническая информация во время беты", [
                 "Пока Rulit в бета-версии, каждый телефон отправляет короткую техническую запись: модель телефона, версию Android и приложения, число машин, состояние синхронизации и последнюю ошибку. Она нужна только чтобы помогать тестерам и исправлять ошибки. Данных о машинах в ней нет.",
+                "Ещё телефон считает, как часто и как быстро отвечала каждая модель ИИ и исправили ли вы её ответ: только счётчики, без фото, текстов и чисел.",
                 "В ней есть и то, включены ли копии на Google Диск, когда была последняя и почему не получилась, если не получилась, — но не ваш аккаунт Google.",
             ]),
             ("Обновления и сообщения о проблемах", [

@@ -40,7 +40,7 @@ NOTE = "Esta es una traducción. En caso de discrepancia, prevalece la versión 
 PRIVACY = {
     "title": "Rulit — Política de privacidad",
     "h1": "Política de privacidad",
-    "updated": "Vigente desde el 30 de diciembre de 2026",
+    "updated": "Vigente desde el 31 de diciembre de 2026",
     "note": NOTE,
     "summary_h": "En resumen",
     "summary": [
@@ -85,6 +85,7 @@ PRIVACY = {
         ]),
         ("Información técnica durante la beta", [
             "Mientras Rulit está en beta, cada teléfono envía un breve registro técnico: modelo del teléfono, versión de Android, versión de la app, número de coches, estado de la sincronización y último error. Solo lo usamos para ayudar a los probadores y corregir problemas. No contiene datos de los coches.",
+            "También cuenta cuántas veces respondió cada modelo de IA, con qué rapidez y si corregiste su respuesta: solo contadores, sin fotos, textos ni números.",
             "También indica si las copias en Google Drive están activadas, cuándo se hizo la última y por qué falló, si falló; no tu cuenta de Google.",
         ]),
         ("Actualizaciones e informes de problemas", [
