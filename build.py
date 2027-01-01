@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Builds index.html (English) and ru/index.html (Russian) from one template, so both pages always match.
 Run: python3 build.py   (no dependencies)."""
+import datetime
 from pathlib import Path
+
+# Year in the footer. assets/lang.js puts the current year there; this one is only for browsers without JavaScript.
+YEAR = datetime.date.today().year
 
 ICONS = {
     "bell": '<path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/>',
@@ -46,7 +50,6 @@ T = {
         "c_h": "Want to try Rulit?",
         "c_p": "Write to us — we'll add you to the beta. Questions and ideas are welcome too.",
         "c_btn": "support@rulit.app",
-        "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20beta",
         "lang_en": 'aria-current="page"', "lang_ru": "",
         "priv_link": "Privacy policy", "priv_href": "privacy/", "terms_link": "Terms of use",
@@ -81,7 +84,6 @@ T = {
         "c_h": "Хотите попробовать Rulit?",
         "c_p": "Напишите нам — добавим вас в бету. Вопросы и идеи тоже приветствуются.",
         "c_btn": "support@rulit.app",
-        "footer": "© 2026 Rulit",
         "mailto": "mailto:support@rulit.app?subject=Rulit%20%D0%B1%D0%B5%D1%82%D0%B0",
         "lang_en": "", "lang_ru": 'aria-current="page"',
         "priv_link": "Политика конфиденциальности", "priv_href": "privacy/", "terms_link": "Условия использования",
@@ -160,7 +162,7 @@ def bottom(t: dict, lang: str, d: str) -> str:
     p = "/" + prefix(lang)
     return f"""  <footer>
     <div class="wrap">
-      <span>{t['footer']}</span>
+      <span dir="ltr">© <span data-year>{YEAR}</span> Rulit</span>
       <span class="links"><a href="{p}privacy/">{t['priv_link']}</a> · <a href="{p}terms/">{t['terms_link']}</a> · <a href="mailto:support@rulit.app" dir="ltr">support@rulit.app</a></span>
     </div>
   </footer>

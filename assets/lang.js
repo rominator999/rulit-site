@@ -1,3 +1,11 @@
+// The year in the footer is always the current one (like YEAR(TODAY()) in Excel).
+(function () {
+  var year = new Date().getFullYear();
+  document.querySelectorAll("[data-year]").forEach(function (e) {
+    if (year > Number(e.textContent)) e.textContent = year;
+  });
+})();
+
 // First visit to rulit.app/ → the browser's language, if the site has it. A language picked by hand is remembered (this browser only).
 (function () {
   var KEY = "rulit-lang", SITE = ["ru", "fr", "es", "ar"];

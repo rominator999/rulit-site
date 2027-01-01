@@ -30,7 +30,6 @@ HOME = {
     "c_h": "Envie d'essayer Rulit ?",
     "c_p": "Écrivez-nous — nous vous ajouterons à la bêta. Questions et idées bienvenues.",
     "c_btn": "support@rulit.app",
-    "footer": "© 2026 Rulit",
     "mailto": "mailto:support@rulit.app?subject=Rulit%20beta",
     "priv_link": "Confidentialité", "terms_link": "Conditions d'utilisation",
 }

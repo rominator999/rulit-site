@@ -31,7 +31,6 @@ HOME = {
     "c_h": "هل تودّ تجربة Rulit؟",
     "c_p": "راسلنا وسنضيفك إلى النسخة التجريبية. نرحّب أيضًا بأسئلتك وأفكارك.",
     "c_btn": "support@rulit.app",
-    "footer": "© 2026 Rulit",
     "mailto": "mailto:support@rulit.app?subject=Rulit%20beta",
     "priv_link": "الخصوصية", "terms_link": "شروط الاستخدام",
 }
